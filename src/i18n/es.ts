@@ -3,9 +3,9 @@
 export const es = {
   "meta.title": "Rolboard: tu campaña de rol, en un solo lugar",
   "meta.description":
-    "Rolboard es un tablero para dirigir campañas de rol de mesa: sesiones, arcos, NPCs, locaciones, facciones, quests y un tracker de combate. Gratis, de código abierto y local.",
+    "Rolboard es un tablero para dirigir campañas de rol de mesa: sesiones, arcos, NPCs, ubicaciones, facciones, quests y un tracker de combate. Gratis, de código abierto y local.",
   "g.meta.description":
-    "Cómo preparar tu vault de Obsidian para Rolboard: carpetas, frontmatter, wikilinks, reindexado y exportación. Rolboard solo lee tus notas, nunca las modifica.",
+    "Cómo preparar tu vault de Obsidian para Rolboard: carpetas, frontmatter, wikilinks, reindexado y exportación. Rolboard no modifica tus notas.",
   "nav.faq": "Preguntas",
   "meta.download.title": "Descargar Rolboard: Windows, Linux, Android y Docker",
   "meta.download.description":
@@ -60,7 +60,7 @@ export const es = {
   "g.t.npc.keys":
     "Tipo y estado, datos libres, ubicación, facciones y vínculos con otros NPCs y con jugadores.",
   "g.t.ses.keys":
-    "Número, fecha, estado, etiquetas, título y arco. Un número decimal como 4.1 es un interludio; la etiqueta de oneshot los numera aparte.",
+    "Número, fecha, estado, etiquetas, título y arco. Un número decimal como 4.1 es un interludio; la etiqueta <code>oneshot</code> numera aparte los oneshots.",
   "sync.multi.title": "Si lo usa más de un Master",
   "sync.multi.body":
     "<ul><li>La clave de admin es una sola por servidor y da acceso a todo: ver y modificar todas las campañas y crear nuevas. Guárdala tú y no se la des a otros Masters.</li><li>Cada campaña tiene su propio código de acceso. Dale a cada Master solo el de su campaña: con él entra a esa campaña y a ninguna otra, y los datos de cada una están aislados.</li><li>No hay cuentas ni roles. Quien conoce el código de una campaña puede ver y editar todo su contenido, secretos incluidos, así que compártelo solo con gente de confianza.</li><li>Si los Masters no confían entre sí, o cada uno quiere administrar sus propias campañas, lo más limpio es una instancia por Master, cada una con su clave de admin.</li></ul>",
@@ -101,7 +101,7 @@ export const es = {
   "hero.title1": "Tu campaña de rol,",
   "hero.title2": "en un solo lugar.",
   "hero.lead":
-    "Sesiones, arcos, NPCs, locaciones, facciones, quests y un tracker de combate. Rolboard guarda la historia de tu campaña para que tú te ocupes de contarla.",
+    "Sesiones, arcos, NPCs, ubicaciones, facciones, quests y un tracker de combate. Rolboard guarda la historia de tu campaña para que tú te ocupes de contarla.",
   "hero.cta": "Descargar gratis",
   "hero.code": "Ver el código",
   "hero.meta": "Windows · Linux · Android · Docker",
@@ -124,7 +124,7 @@ export const es = {
   "dice.none": "Sin tiradas todavía",
 
   "features.eyebrow": "Qué hace",
-  "features.title": "Todo lo que necesitas entre sesión y sesión",
+  "features.title": "Lo que necesitas entre sesión y sesión: arcos, NPCs, combate",
   "codex.label": "Funciones de Rolboard",
   "f1.title": "Arcos y sesiones",
   "f2.title": "Elenco con memoria",
@@ -132,14 +132,14 @@ export const es = {
   "f4.title": "Tracker de combate",
   "f5.title": "Objetos y monedas",
   "f5.text":
-    "Un catálogo con precios en varias monedas, inventarios de NPCs y jugadores, y tiendas por locación.",
+    "Un catálogo con precios en varias monedas, inventarios de NPCs y jugadores, y tiendas por ubicación.",
   "f6.title": "Secretos y wardails",
   "f6.text":
     "Qué sabe quién, qué está oculto y qué ya se reveló; y los temas sensibles de la mesa siempre a la vista al jugar.",
   "f7.title": "Búsqueda global",
   "f8.title": "Imágenes y color",
   "f8.text":
-    "Una imagen por NPC, jugador, locación, facción, objeto, arco, lore y quest, y un color por tipo.",
+    "Una imagen por NPC, jugador, ubicación, facción, objeto, arco, lore y quest, y un color por tipo.",
   "f9.title": "Tuyo y local",
   "f9.text":
     "Sin cuentas ni nube. La app de escritorio guarda todo en tu computadora; si prefieres, la instalas en tu servidor con Docker.",
@@ -165,11 +165,11 @@ export const es = {
   "s5.eyebrow": "Mundo",
   "s5.title": "Lore con orden propio",
   "s5.text":
-    "Entradas por categoría, enlazadas a arcos y locaciones, y una línea de tiempo con fechas libres como «Año 205». Con Markdown, avisos al estilo Obsidian y tablas.",
+    "Entradas por categoría, enlazadas a arcos y ubicaciones, y una línea de tiempo con fechas libres como «Año 205». Con Markdown, avisos al estilo Obsidian y tablas.",
   "s6.eyebrow": "Búsqueda",
-  "s6.title": "Todo, con Ctrl + K",
+  "s6.title": "Cualquier ficha, con Ctrl + K",
   "s6.text":
-    "Una paleta de comandos para saltar a cualquier ficha de la campaña sin pasar por los menús. Escribe, elige y listo: ideal a mitad de partida.",
+    "Una paleta de comandos para saltar a cualquier ficha de la campaña sin pasar por los menús. Escribe, elige y salta a la ficha. Sirve a mitad de partida.",
   "s4.eyebrow": "Android",
   "s4.title": "También en el bolsillo",
   "s4.text":
@@ -190,13 +190,13 @@ export const es = {
   "obs.eyebrow": "Obsidian",
   "obs.title": "¿Ya tienes tu campaña en Obsidian?",
   "obs.text":
-    "Apunta Rolboard a tu vault y toca <em>Reindexar</em>. Tus notas de NPCs, locaciones, facciones, personajes, arcos y sesiones se convierten en fichas. Rolboard solo lee: nunca modifica tus notas.",
+    "Apunta Rolboard a tu vault y toca <em>Reindexar</em>. Tus notas de NPCs, ubicaciones, facciones, personajes, arcos y sesiones se convierten en fichas.",
   "obs.more": "Cómo preparar tu vault →",
   "obs.tree": "Estructura de carpetas del vault",
   "obs.root": "Mi campaña/",
   "obs.arcs": "→ arcos",
   "obs.npcs": "→ NPCs",
-  "obs.locations": "→ locaciones",
+  "obs.locations": "→ ubicaciones",
   "obs.factions": "→ facciones",
   "obs.characters": "→ personajes",
   "obs.sessions": "→ sesiones",
@@ -210,7 +210,7 @@ export const es = {
     "Sí, y lo va a seguir siendo. Rolboard es de código abierto bajo licencia MIT: no hay cuentas, planes pagos ni publicidad. Puedes leer el código, compilarlo tú mismo o adaptarlo a tu mesa.",
   "faq.systemq": "¿Con qué sistema de juego funciona?",
   "faq.systema":
-    "Con cualquiera. Rolboard no trae reglas ni tira dados: guarda la historia de la campaña. Los atributos y habilidades son campos libres que defines tú, y el tracker de combate admite iniciativa numérica o turnos rápidos y lentos. Se usó con D&amp;D y con el juego de rol de Cosmere, pero sirve para cualquier sistema.",
+    "Con cualquiera. Rolboard no trae reglas ni tira dados: guarda la historia de la campaña. Los atributos y habilidades son campos libres que defines tú, y el tracker de combate admite iniciativa numérica o turnos rápidos y lentos. Lo probé con D&amp;D y con el juego de rol de Cosmere.",
   "faq.playersq": "¿Mis jugadores pueden verla?",
   "faq.playersa":
     "No. Rolboard es la herramienta de quien dirige: no hay vista ni cuentas para jugadores, así que tus notas, secretos y planes quedan solo para ti.",
@@ -231,7 +231,7 @@ export const es = {
     "Por ahora no: la app no está probada ni firmada para Mac. Si tienes un servidor o una computadora siempre encendida, puedes instalar la versión Docker y usarla desde el navegador del Mac, o de cualquier otro dispositivo de tu red.",
   "faq.q4": "¿Necesito Obsidian?",
   "faq.a4":
-    "No. Rolboard funciona por su cuenta: puedes crear campañas, NPCs, locaciones y sesiones directamente en la app. Si ya llevas tu campaña en Obsidian, apúntalo a tu vault para importar tus notas; cada vez que reindexas se traen los cambios, y desde cada ficha puedes ver la nota completa. Rolboard solo lee: nunca modifica tu vault.",
+    "No. Rolboard funciona por su cuenta: puedes crear campañas, NPCs, ubicaciones y sesiones directamente en la app. Si ya llevas tu campaña en Obsidian, apúntalo a tu vault para importar tus notas; cada vez que reindexas se traen los cambios, y desde cada ficha puedes ver la nota completa.",
 
   "report.title": "¿Encontraste un error?",
   "report.text":
@@ -240,8 +240,8 @@ export const es = {
   "report.list": "Ver issues abiertos",
 
   "dl.eyebrow": "Descargar",
-  "dl.title": "Gratis. Para siempre.",
-  "dl.sub": "Rolboard es de código abierto. Elige cómo usarlo.",
+  "dl.title": "Gratis y de código abierto.",
+  "dl.sub": "Elige cómo usarlo.",
   "dl.win.btn": "Descargar para Windows",
   "dl.win.note":
     "No está firmado: si Windows muestra un aviso, elige <em>Más información → Ejecutar de todas formas</em>.",
@@ -268,7 +268,7 @@ export const es = {
   "g.meta.title": "Rolboard con Obsidian: convierte tu vault en fichas",
   "g.title": "Tu vault de Obsidian, convertido en fichas.",
   "g.lead":
-    "Apunta Rolboard a tu carpeta y toca <em>Reindexar</em>. Tus notas de NPCs, locaciones, facciones, personajes, arcos, sesiones y lore pasan a ser fichas con relaciones. Rolboard solo lee: nunca modifica tus notas.",
+    "Apunta Rolboard a tu carpeta y toca <em>Reindexar</em>. Tus notas de NPCs, ubicaciones, facciones, personajes, arcos, sesiones y lore pasan a ser fichas con relaciones. Rolboard solo lee: nunca modifica tus notas.",
   "g.cta.download": "Descargar Rolboard",
   "g.cta.template": "Ver el vault de ejemplo",
   "g.steps.eyebrow": "Cómo funciona",
@@ -288,9 +288,9 @@ export const es = {
   "g.t.entity": "Se convierte en",
   "g.t.keys": "Claves de frontmatter que lee",
   "g.t.npc": "NPCs",
-  "g.t.loc": "Locaciones",
+  "g.t.loc": "Ubicaciones",
   "g.t.loc.keys":
-    "Tipo (planeta, región, ciudad, estructura o plano) y locación padre: forman un árbol.",
+    "Tipo (planeta, región, ciudad, estructura o plano) y ubicación padre: forman un árbol.",
   "g.t.grp": "Facciones",
   "g.t.grp.keys":
     "Alineación y líder. Los miembros salen de las notas de NPC y de personaje.",
@@ -302,14 +302,14 @@ export const es = {
     "Orden del arco y del subarco, título, estado y misión principal.",
   "g.t.ses": "Sesiones",
   "g.t.lore": "Entradas de lore",
-  "g.t.lore.keys": "Categoría (se crea si no existe), arco y locación.",
+  "g.t.lore.keys": "Categoría (se crea si no existe), arco y ubicación.",
   "g.ex.eyebrow": "Un ejemplo",
   "g.ex.title": "Una nota de NPC",
   "g.ex.text":
     "El frontmatter es YAML. Los wikilinks van entre comillas. <code>tipo</code> es el tipo de NPC de la campaña: si todavía no existe, Rolboard lo crea. <code>faccion</code> y <code>vinculado_a</code> son listas.",
   "g.ex.label": "Ejemplo de nota de NPC",
-  "g.det.eyebrow": "Detalles que importan",
-  "g.det.title": "Pensado para que no pierdas nada",
+  "g.det.eyebrow": "Detalles",
+  "g.det.title": "Cómo trata tus notas",
   "g.d1.title": "Wikilinks, sin adivinar",
   "g.d1.text":
     "<code>[[Nombre]]</code> y <code>[[Nombre|Alias]]</code> se buscan por nombre y por el tipo que espera cada campo. Si hay cero o varias coincidencias, Rolboard no elige: te lo reporta como enlace sin resolver.",
@@ -372,13 +372,13 @@ export const es = {
     "Fichas, sesiones, notas y secretos incluidos. Lo que lee viaja al servicio de IA que uses: si no quieres que un secreto salga de tu equipo, no conectes ese cliente.",
   "a.d2.title": "Crea y edita",
   "a.d2.text":
-    "Crea y edita NPCs, quests, lore, objetos, sesiones, locaciones y más. No borra nada ni reindexa tu vault.",
+    "Crea y edita NPCs, quests, lore, objetos, sesiones, ubicaciones y más. No borra nada ni reindexa tu vault.",
   "a.d3.title": "Sin claves ni red pública",
   "a.d3.text":
     "En escritorio la conexión pasa por un socket local, solo para tu usuario. Con Docker usa el código de acceso de cada campaña: una conexión, una campaña.",
-  "a.opt.title": "Totalmente opcional",
+  "a.opt.title": "Opcional",
   "a.opt.text":
-    "Rolboard es el mismo con o sin esto. Si no te interesa, ignora esta página: no cambia nada de tu campaña.",
+    "Rolboard es el mismo con o sin esto.",
   "a.opt.i1": "Apagado hasta que lo actives",
   "a.opt.i2": "Cada persona elige en su equipo",
   "a.opt.i3": "Se puede apagar en cualquier momento",

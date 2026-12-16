@@ -5,7 +5,7 @@ export const en: Record<Key, string> = {
   "meta.description":
     "Rolboard is a board for running tabletop RPG campaigns: sessions, arcs, NPCs, locations, factions, quests and a combat tracker. Free, open source and local.",
   "g.meta.description":
-    "How to set up your Obsidian vault for Rolboard: folders, frontmatter, wikilinks, reindexing and export. Rolboard only reads your notes and never modifies them.",
+    "How to set up your Obsidian vault for Rolboard: folders, frontmatter, wikilinks, reindexing and export. Rolboard does not modify your notes.",
   "nav.faq": "FAQ",
   "meta.download.title":
     "Download Rolboard: Windows, Linux, Android and Docker",
@@ -61,10 +61,10 @@ export const en: Record<Key, string> = {
   "g.t.npc.keys":
     "Type and status, free-form details, location, factions and links to other NPCs and to players.",
   "g.t.ses.keys":
-    "Number, date, status, tags, title and arc. A decimal number like 4.1 is an interlude; the oneshot tag numbers them on their own.",
-  "sync.multi.title": "If more than one Master uses it",
+    "Number, date, status, tags, title and arc. A decimal number like 4.1 is an interlude; the <code>oneshot</code> tag numbers oneshots separately.",
+  "sync.multi.title": "If more than one GM uses it",
   "sync.multi.body":
-    "<ul><li>The admin key is a single one per server and gives access to everything: viewing and changing every campaign and creating new ones. Keep it yourself and don't hand it to other Masters.</li><li>Each campaign has its own access code. Give each Master only the code of their campaign: it opens that campaign and no other, and each campaign's data is isolated.</li><li>There are no accounts or roles. Whoever knows a campaign's code can see and edit all of its content, secrets included, so share it only with people you trust.</li><li>If the Masters don't trust each other, or each wants to manage their own campaigns, the cleanest option is one instance per Master, each with its own admin key.</li></ul>",
+    "<ul><li>The admin key is a single one per server and gives access to everything: viewing and changing every campaign and creating new ones. Keep it yourself and don't hand it to other GMs.</li><li>Each campaign has its own access code. Give each GM only the code of their campaign: it opens that campaign and no other, and each campaign's data is isolated.</li><li>There are no accounts or roles. Whoever knows a campaign's code can see and edit all of its content, secrets included, so share it only with people you trust.</li><li>If the GMs don't trust each other, or each wants to manage their own campaigns, the cleanest option is one instance per GM, each with its own admin key.</li></ul>",
   "not.vtt": "It's not a VTT or a character sheet.",
   "not.rules": "It ships no rules.",
   "not.dice": "It doesn't roll dice.",
@@ -107,7 +107,7 @@ export const en: Record<Key, string> = {
   "hero.code": "View the code",
   "hero.meta": "Windows · Linux · Android · Docker",
 
-  "demo.label": "Test table",
+  "demo.label": "Demo table",
   "demo.title": "Ambush at the lighthouse",
   "demo.round": "Round",
   "demo.next": "Next turn",
@@ -125,7 +125,7 @@ export const en: Record<Key, string> = {
   "dice.none": "No rolls yet",
 
   "features.eyebrow": "What it does",
-  "features.title": "Everything you need between sessions",
+  "features.title": "What you need between sessions: arcs, NPCs, combat",
   "codex.label": "Rolboard features",
   "f1.title": "Arcs and sessions",
   "f2.title": "A cast with memory",
@@ -168,9 +168,9 @@ export const en: Record<Key, string> = {
   "s5.text":
     "Entries by category, linked to arcs and locations, and a timeline with free-form dates like “Year 205”. With Markdown, Obsidian-style notices and tables.",
   "s6.eyebrow": "Search",
-  "s6.title": "Everything, with Ctrl + K",
+  "s6.title": "Any sheet, with Ctrl + K",
   "s6.text":
-    "A command palette to jump to any sheet in the campaign without going through menus. Type, pick and go: ideal mid-game.",
+    "A command palette to jump to any sheet in the campaign without going through menus. Type, pick and jump to the sheet. Handy mid-game.",
   "s4.eyebrow": "Android",
   "s4.title": "In your pocket too",
   "s4.text":
@@ -191,7 +191,7 @@ export const en: Record<Key, string> = {
   "obs.eyebrow": "Obsidian",
   "obs.title": "Already running your campaign in Obsidian?",
   "obs.text":
-    "Point Rolboard at your vault and press <em>Reindex</em>. Your notes on NPCs, locations, factions, characters, arcs and sessions become sheets. Rolboard only reads: it never changes your notes.",
+    "Point Rolboard at your vault and press <em>Reindex</em>. Your notes on NPCs, locations, factions, characters, arcs and sessions become sheets.",
   "obs.more": "How to set up your vault →",
   "obs.tree": "Vault folder structure",
   "obs.root": "My campaign/",
@@ -211,7 +211,7 @@ export const en: Record<Key, string> = {
     "Yes, and it will stay that way. Rolboard is open source under the MIT license: no accounts, paid plans or ads. You can read the code, build it yourself or adapt it to your table.",
   "faq.systemq": "Which game system does it work with?",
   "faq.systema":
-    "Any of them. Rolboard ships no rules and doesn't roll dice: it keeps the campaign's story. Attributes and skills are free-form fields you define, and the combat tracker supports numeric initiative or fast and slow turns. It's been used with D&amp;D and the Cosmere RPG, but it works for any system.",
+    "Any of them. Rolboard ships no rules and doesn't roll dice: it keeps the campaign's story. Attributes and skills are free-form fields you define, and the combat tracker supports numeric initiative or fast and slow turns. I've tested it with D&amp;D and the Cosmere RPG.",
   "faq.playersq": "Can my players see it?",
   "faq.playersa":
     "No. Rolboard is the GM's tool: there's no player view or player accounts, so your notes, secrets and plans stay yours.",
@@ -232,7 +232,7 @@ export const en: Record<Key, string> = {
     "Not yet: the app isn't tested or signed for Mac. If you have a server or an always-on computer, you can install the Docker version and use it from the Mac's browser, or from any other device on your network.",
   "faq.q4": "Do I need Obsidian?",
   "faq.a4":
-    "No. Rolboard works on its own: you can create campaigns, NPCs, locations and sessions right in the app. If you already keep your campaign in Obsidian, point it at your vault to import your notes; every reindex brings in the changes, and each sheet can show the full note. Rolboard only reads: it never changes your vault.",
+    "No. Rolboard works on its own: you can create campaigns, NPCs, locations and sessions right in the app. If you already keep your campaign in Obsidian, point it at your vault to import your notes; every reindex brings in the changes, and each sheet can show the full note.",
 
   "report.title": "Found a bug?",
   "report.text":
@@ -241,8 +241,8 @@ export const en: Record<Key, string> = {
   "report.list": "See open issues",
 
   "dl.eyebrow": "Download",
-  "dl.title": "Free. Forever.",
-  "dl.sub": "Rolboard is open source. Pick how to use it.",
+  "dl.title": "Free and open source.",
+  "dl.sub": "Pick how to use it.",
   "dl.win.btn": "Download for Windows",
   "dl.win.note":
     "It isn't signed: if Windows shows a warning, choose <em>More info → Run anyway</em>.",
@@ -308,8 +308,8 @@ export const en: Record<Key, string> = {
   "g.ex.text":
     "The frontmatter is YAML. Wikilinks go in quotes. <code>tipo</code> is the campaign's NPC type: if it doesn't exist yet, Rolboard creates it. <code>faccion</code> and <code>vinculado_a</code> are lists.",
   "g.ex.label": "NPC note example",
-  "g.det.eyebrow": "Details that matter",
-  "g.det.title": "Built so you lose nothing",
+  "g.det.eyebrow": "Details",
+  "g.det.title": "How it treats your notes",
   "g.d1.title": "Wikilinks, no guessing",
   "g.d1.text":
     "<code>[[Name]]</code> and <code>[[Name|Alias]]</code> are looked up by name and by the type each field expects. If there are zero or several matches, Rolboard doesn't pick one: it reports an unresolved link.",
@@ -375,9 +375,9 @@ export const en: Record<Key, string> = {
   "a.d3.title": "No keys, no public network",
   "a.d3.text":
     "On desktop the connection goes through a local socket, for your user only. With Docker it uses each campaign's access code: one connection, one campaign.",
-  "a.opt.title": "Entirely optional",
+  "a.opt.title": "Optional",
   "a.opt.text":
-    "Rolboard is the same with or without this. If it's not for you, skip this page: nothing about your campaign changes.",
+    "Rolboard is the same with or without this.",
   "a.opt.i1": "Off until you turn it on",
   "a.opt.i2": "Each person chooses for themselves",
   "a.opt.i3": "Can be turned off at any time",
